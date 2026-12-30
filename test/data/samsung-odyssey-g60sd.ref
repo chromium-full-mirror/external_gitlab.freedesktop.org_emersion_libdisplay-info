@@ -54,7 +54,7 @@ Block 1, CTA-861 Extension Block:
   Basic audio support
   Supports YCbCr 4:4:4
   Supports YCbCr 4:2:2
-  Native detailed modes: 0
+  Native DTDs: 0
   HDMI Forum EDID Extension Override Data Block:
     EDID Extension Block Count: 2
   Video Data Block:
@@ -95,6 +95,8 @@ Block 1, CTA-861 Extension Block:
     Supports 12-bits/component Deep Color 4:2:0 Pixel Encoding
     Supports 10-bits/component Deep Color 4:2:0 Pixel Encoding
     Supports Auto Low-Latency Mode
+    VRRmin: 0 Hz
+    VRRmax: 0 Hz
     Supports VESA DSC 1.2a compression
     Supports Compressed Video Transport for 4:2:0 Pixel Encoding
     Supports 12 bpc Compressed Video Transport
@@ -104,14 +106,18 @@ Block 1, CTA-861 Extension Block:
     Maximum number of bytes in a line of chunks: 12288
   Vendor-Specific Data Block (AMD), OUI 00-00-1A:
     Version: 3
-    Feature Caps: 0x07
+    Flags 1: 0x07
+      FreeSync Supported
+      FreeSync 2 HDR Supported
     Minimum Refresh Rate: 48 Hz
-    Maximum Refresh Rate: 240 Hz
-    Flags 1.x: 0xe9 (MCCS)
-    Flags 2.x: 0x80
+    Maximum Refresh Rate: 360 Hz
+    MCCS VCP Code: 0xe9
+    Flags 5: 0x80
+      Display is OLED
     Maximum luminance: 96 (400.000 cd/m^2)
     Minimum luminance: 1 (0.000 cd/m^2)
-    Unknown: 0x4b 0x02
+    Maximum luminance (without local dimming): 75 (253.810 cd/m^2)
+    Minimum luminance (without local dimming): 2 (0.000 cd/m^2)
   HDR Static Metadata Data Block:
     Electro optical transfer functions:
       Traditional gamma - SDR luminance range
@@ -148,6 +154,8 @@ Block 1, CTA-861 Extension Block:
 
 Failures:
 
+Block 1, CTA-861 Extension Block:
+  Vendor-Specific Data Block (HDMI Forum), OUI C4-5D-D8: UHD VIC bit is 1, but no related VIC codes are present.
 EDID:
   Base EDID: HDMI Forum EDID Extension Override Data Block specified 2 extension block(s), but found 1 extension block(s).
 

@@ -47,7 +47,7 @@ Block 2, CTA-861 Extension Block:
   Basic audio support
   Supports YCbCr 4:4:4
   Supports YCbCr 4:2:2
-  Native detailed modes: 2
+  Native DTDs: 2
   Video Data Block:
     VIC 118:  3840x2160  120.000000 Hz  16:9    270.000 kHz   1188.000000 MHz
     VIC   2:   720x480    59.940060 Hz   4:3     31.469 kHz     27.000000 MHz
@@ -163,11 +163,18 @@ Block 2, CTA-861 Extension Block:
     All VDB SVDs
   Vendor-Specific Data Block (AMD), OUI 00-00-1A:
     Version: 2
-    Feature Caps: 0x1f
+    Flags 1: 0x1f
+      FreeSync Supported
+      FreeSync 2 HDR Supported
+      Global Backlight Control Supported
+      Local Dimming Supported
     Minimum Refresh Rate: 48 Hz
     Maximum Refresh Rate: 144 Hz
-    Flags 1.x: 0x00
-    Flags 2.x: 0x2f
+    Flags 5: 0x2f
+      sRGB EOTF Supported
+      BT.709 EOTF Supported
+      Gamma 2.2 EOTF Supported
+      Gamma 2.6 EOTF Supported
     Maximum luminance: 98 (417.710 cd/m^2)
     Minimum luminance: 38 (0.093 cd/m^2)
     Maximum luminance (without local dimming): 98 (417.710 cd/m^2)
@@ -213,7 +220,6 @@ EDID:
     Vertical Freq: 24.000 - 144.001 Hz (Monitor: 59.000 - 70.000 Hz)
     Horizontal Freq: 15.625 - 333.216 kHz (Monitor: 31.000 - 140.000 kHz)
     Maximum Clock: 1306.210 MHz (Monitor: 600.000 MHz)
-  CTA-861: Multiple native progressive timings are defined.
   CTA-861: Native progressive resolution of 2560x1440 is smaller than the max preferred progressive resolution 3840x2160.
 
 Failures:

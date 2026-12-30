@@ -39,7 +39,7 @@ Block 1, CTA-861 Extension Block:
   Revision: 3
   Underscans IT Video Formats by default
   Basic audio support
-  Native detailed modes: 0
+  Native DTDs: 0
   Audio Data Block:
     Linear PCM:
       Max channels: 2

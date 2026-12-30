@@ -11,7 +11,7 @@ include:
 # $ git push -f -o ci.variable="FDO_FORCE_REBUILD=1"
 variables:
   FDO_UPSTREAM_REPO: 'emersion/libdisplay-info'
-  FDO_DISTRIBUTION_TAG: '2025-01-20.0'
+  FDO_DISTRIBUTION_TAG: '2026-12-30.0'
 
 workflow:
   rules:
@@ -38,7 +38,7 @@ prepare-container:
   extends: .fdo.container-build@alpine@x86_64
   stage: "Prepare container"
   variables:
-    V4L_UTILS_COMMIT: 1316a80455ef70889bea89491f37cd69170f3ee7
+    V4L_UTILS_COMMIT: 5ee1519aa940e5c7fc0c6a0144731a6101f45f8b
     FDO_BASE_IMAGE: alpine:latest
     FDO_DISTRIBUTION_PACKAGES: |
       build-base clang compiler-rt meson make git gcovr py3-pygments go hwdata

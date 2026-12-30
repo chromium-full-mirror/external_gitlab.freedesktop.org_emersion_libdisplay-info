@@ -1433,7 +1433,7 @@ print_cta(const struct di_edid_cta *cta)
 	if (cta_flags->ycc422) {
 		printf("  Supports YCbCr 4:2:2\n");
 	}
-	printf("  Native detailed modes: %d\n", cta_flags->native_dtds);
+	printf("  Native DTDs: %d\n", cta_flags->native_dtds);
 
 	data_blocks = di_edid_cta_get_data_blocks(cta);
 	for (i = 0; data_blocks[i] != NULL; i++) {

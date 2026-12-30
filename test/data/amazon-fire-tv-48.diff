@@ -30,7 +30,7 @@
    Vendor-Specific Video Data Block (Dolby), OUI 00-D0-46:
      Version: 2 (12 bytes)
      Supports YUV422 12 bit
-@@ -158,20 +156,35 @@
+@@ -158,27 +156,35 @@
      BT2020cYCC
      BT2020YCC
      BT2020RGB
@@ -39,11 +39,18 @@
 -    All VDB SVDs
 -  Vendor-Specific Data Block (AMD), OUI 00-00-1A:
 -    Version: 2
--    Feature Caps: 0x1f
+-    Flags 1: 0x1f
+-      FreeSync Supported
+-      FreeSync 2 HDR Supported
+-      Global Backlight Control Supported
+-      Local Dimming Supported
 -    Minimum Refresh Rate: 48 Hz
 -    Maximum Refresh Rate: 144 Hz
--    Flags 1.x: 0x00
--    Flags 2.x: 0x2f
+-    Flags 5: 0x2f
+-      sRGB EOTF Supported
+-      BT.709 EOTF Supported
+-      Gamma 2.2 EOTF Supported
+-      Gamma 2.6 EOTF Supported
 -    Maximum luminance: 98 (417.710 cd/m^2)
 -    Minimum luminance: 38 (0.093 cd/m^2)
 -    Maximum luminance (without local dimming): 98 (417.710 cd/m^2)
@@ -79,7 +86,7 @@
    HDR Static Metadata Data Block:
      Electro optical transfer functions:
        Traditional gamma - SDR luminance range
-@@ -180,13 +193,12 @@
+@@ -187,13 +193,12 @@
        Hybrid Log-Gamma
      Supported static metadata descriptors:
        Static metadata type 1
@@ -94,7 +101,7 @@
    Display Product Type: Standalone display device
    Video Timing Modes Type 1 - Detailed Timings Data Block:
      DTD:  3840x2160  144.000362 Hz  16:9    333.217 kHz   1306.210000 MHz (aspect 16:9, no 3D stereo, preferred)
-@@ -195,37 +207,12 @@
+@@ -202,36 +207,12 @@
      DTD:  2560x1440  144.000766 Hz  16:9    222.193 kHz    586.590000 MHz (aspect 16:9, no 3D stereo)
                 Hfront   40 Hsync  32 Hback    8 Hpol N
                 Vfront    6 Vsync   8 Vback   89 Vpol N
@@ -116,7 +123,6 @@
 -    Vertical Freq: 24.000 - 144.001 Hz (Monitor: 59.000 - 70.000 Hz)
 -    Horizontal Freq: 15.625 - 333.216 kHz (Monitor: 31.000 - 140.000 kHz)
 -    Maximum Clock: 1306.210 MHz (Monitor: 600.000 MHz)
--  CTA-861: Multiple native progressive timings are defined.
 -  CTA-861: Native progressive resolution of 2560x1440 is smaller than the max preferred progressive resolution 3840x2160.
 -
  Failures:

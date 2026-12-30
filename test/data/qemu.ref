@@ -52,7 +52,7 @@ Checksum: 0x3a
 
 Block 1, CTA-861 Extension Block:
   Revision: 3
-  Native detailed modes: 0
+  Native DTDs: 0
   Video Data Block:
     VIC 125:  5120x2160   50.000000 Hz  64:27   112.500 kHz    742.500000 MHz
     VIC 101:  4096x2160   50.000000 Hz 256:135  112.500 kHz    594.000000 MHz
@@ -75,7 +75,7 @@ Warnings:
 
 Block 1, CTA-861 Extension Block:
   IT Video Formats are overscanned by default, but normally this should be underscanned.
-  Video Data Block: VIC 125 and the first DTD are not identical. Is this intended?
+  Video Data Block: The first VIC 125 has width or height >= 4096, adding a VFPDB and NVRDB is strongly recommended.
 
 Failures:
 

@@ -21,11 +21,11 @@
      DC_Y444
      Maximum TMDS clock: 340 MHz
      Extended HDMI video details:
--      Base EDID image size is aspect ratio
+-      Base EDID image size indicates aspect ratio
        HDMI VICs:
          HDMI VIC 1:  3840x2160   30.000000 Hz  16:9     67.500 kHz    297.000000 MHz
          HDMI VIC 2:  3840x2160   25.000000 Hz  16:9     56.250 kHz    297.000000 MHz
-@@ -162,26 +158,12 @@
+@@ -162,32 +158,12 @@
      Application Version: 1
      Full Frame Peak Luminance Index: 0
      Peak Luminance Index: 0
@@ -40,12 +40,12 @@
  ----------------
  
 -Warnings:
-+Failures:
- 
+-
 -Block 0, Base EDID:
 -  Vendor & Product Identification: The serial number is one of the known dummy values, it should probably be set to 0.
- Block 1, CTA-861 Extension Block:
+-Block 1, CTA-861 Extension Block:
 -  Video Data Block: VIC 118 and the first DTD are not identical. Is this intended?
+-  Vendor-Specific Data Block (HDMI), OUI 00-0C-03: 'Indicates Aspect Ratio' is used for a small display (<= 255 cm), it is better to fill in the actual size
 -  Colorimetry Data Block: Set the sRGB colorimetry bit to avoid interop issues.
 -EDID:
 -  Base EDID: Some timings are out of range of the Monitor Ranges:
@@ -53,6 +53,10 @@
 -    Horizontal Freq: 15.625 - 270.000 kHz (Monitor: 15.000 - 70.000 kHz)
 -    Maximum Clock: 1188.000 MHz (Monitor: 600.000 MHz)
 -
--EDID conformity: PASS
+ Failures:
+ 
+ Block 1, CTA-861 Extension Block:
+-  Vendor-Specific Data Block (HDMI Forum), OUI C4-5D-D8: HDMI VIC and related CTA VIC codes are present, but the UHD VIC bit is 0.
+-
 +  Vendor-Specific Video Data Block (HDR10+), OUI 90-84-8B: Peak luminance index 0 is reserved.
-+EDID conformity: FAIL
+ EDID conformity: FAIL

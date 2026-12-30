@@ -20,7 +20,7 @@
 -
 -Block 1, CTA-861 Extension Block:
 -  IT Video Formats are overscanned by default, but normally this should be underscanned.
--  Video Data Block: VIC 125 and the first DTD are not identical. Is this intended?
+-  Video Data Block: The first VIC 125 has width or height >= 4096, adding a VFPDB and NVRDB is strongly recommended.
 -
  Failures:
  

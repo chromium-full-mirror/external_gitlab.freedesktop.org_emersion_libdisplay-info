@@ -1,5 +1,14 @@
 --- ref
 +++ di
+@@ -120,7 +120,7 @@
+     FL/FR - Front Left/Right
+     LFE1 - Low Frequency Effects 1
+     FC - Front Center
+-    LS/RS - Left/Right Surround
++    BL/BR - Back Left/Right
+   Video Capability Data Block:
+     YCbCr quantization: No Data
+     RGB quantization: Selectable (via AVI Q)
 @@ -132,7 +132,6 @@
      xvYCC709
      BT2020YCC
@@ -8,7 +17,16 @@
    Vendor-Specific Data Block (HDMI), OUI 00-0C-03:
      Source physical address: 4.0.0.0
      Supports_AI
-@@ -192,25 +191,14 @@
+@@ -157,8 +156,6 @@
+     Supports 12-bits/component Deep Color 4:2:0 Pixel Encoding
+     Supports 10-bits/component Deep Color 4:2:0 Pixel Encoding
+     Supports Auto Low-Latency Mode
+-    VRRmin: 0 Hz
+-    VRRmax: 0 Hz
+     Supports VESA DSC 1.2a compression
+     Supports Compressed Video Transport for 4:2:0 Pixel Encoding
+     Supports 10 bpc Compressed Video Transport
+@@ -194,25 +191,14 @@
      DTD 3:  2560x1440  119.997589 Hz  16:9    182.996 kHz    497.750000 MHz (1872 mm x 1053 mm)
                   Hfront   48 Hsync  32 Hback   80 Hpol P
                   Vfront    3 Vsync   5 Vback   77 Vpol N
@@ -20,7 +38,7 @@
 -Warnings:
 -
 -Block 1, CTA-861 Extension Block:
--  Video Data Block: For improved preferred timing interoperability, set 'Native detailed modes' to 1.
+-  Video Data Block: For improved preferred timing interoperability, set 'Native DTDs' to 1.
 -  Video Capability Data Block: Set Selectable YCbCr Quantization to avoid interop issues.
 -  Colorimetry Data Block: Set the sRGB colorimetry bit to avoid interop issues.
 -
